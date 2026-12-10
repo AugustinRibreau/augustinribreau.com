@@ -17,7 +17,7 @@ export default {
       {
         hid: 'description',
         name: 'description',
-        content: "Ingénieur Full Stack 360° indépendant : je conçois, code et opère des SaaS de bout en bout (Nuxt, Supabase, Stripe). Créateur de LingoPay et de Podium. Missions freelance via Chagner."
+        content: "Ingénieur full stack freelance en Vendée : SaaS, ERP Odoo, e-commerce et billetterie sur mesure (Nuxt, Supabase, Stripe). Créateur de LingoPay et Podium."
       },
       {name: 'format-detection', content: 'telephone=no'},
       {name: "author", content: "Augustin Ribreau"},
