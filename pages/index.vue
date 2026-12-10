@@ -33,7 +33,7 @@
       <li>
         <a class="ligne" href="https://lingopay.fr" target="_blank" rel="noopener">
           <span class="nom">LingoPay</span><span class="type">SaaS · en production</span>
-          <span class="desc">La collecte de dons des écoles et des associations : campagnes, catalogue de dons, marque blanche, et le coût réel du don, affiché.</span>
+          <span class="desc">La collecte de dons et d'adhésions des écoles et des associations&nbsp;: campagnes, catalogue de dons, reçus fiscaux, marque blanche, et le coût réel du don, affiché.</span>
         </a>
         <span class="fleche-note">
           <svg viewBox="0 0 56 30"><path class="trait" style="--l:90" d="M54,26 C40,10 24,6 6,10 M14,4 L5,10 L13,17"/></svg>
@@ -41,38 +41,60 @@
         </span>
       </li>
       <li>
-        <a class="ligne" href="https://kinepilot.fr" target="_blank" rel="noopener">
-          <span class="nom">KinePilot</span><span class="type">SaaS · en production</span>
-          <span class="desc">Les remplacements des kinésithérapeutes, sans la paperasse : calendrier de disponibilités partageable, contrats conformes à l'Ordre générés automatiquement, rétrocession configurable.</span>
-        </a>
-      </li>
-      <li>
-        <a class="ligne" href="https://metibat.fr" target="_blank" rel="noopener">
-          <span class="nom">Metibat</span><span class="type">SaaS · en chantier</span>
-          <span class="desc">La gestion des PME du bâtiment (5 à 50 salariés) : chantiers, devis, planning, pour remplacer les bricolages Airtable et le no-code.</span>
-        </a>
-      </li>
-      <li>
-        <a class="ligne" href="https://scoutlib.com" target="_blank" rel="noopener">
-          <span class="nom">ScoutLib</span><span class="type">Communautaire · gratuit</span>
-          <span class="desc">La bibliothèque vivante des chefs Scouts d'Europe : de quoi préparer réunions, jeux et camps sans réinventer la roue.</span>
-        </a>
-      </li>
-      <li>
-        <a class="ligne" href="https://chronify.fr" target="_blank" rel="noopener">
-          <span class="nom">Chronify</span><span class="type">R&amp;D · matériel</span>
-          <span class="desc">Le chronométrage de courses cyclistes par puces RFID, fait maison : lecteur UHF, FastAPI et classement en direct.</span>
+        <a class="ligne" href="https://podivm.app" target="_blank" rel="noopener">
+          <span class="nom">Podium</span><span class="type">App iOS · sur l'App Store</span>
+          <span class="desc">Le prono rugby entre potes&nbsp;: on monte sa mêlée, on annonce le score exact, on grimpe au classement. Top 14 compris, sans argent réel, sans publicité.</span>
         </a>
       </li>
       <li>
         <a class="ligne" href="https://chagner.fr" target="_blank" rel="noopener">
-          <span class="nom">Sur mesure</span><span class="type">Freelance · Chagner</span>
-          <span class="desc">Missions via ma micro-entreprise : e-commerce et ERP (Odoo, PrestaShop, GCP), back-offices, billetterie, intégrations.</span>
+          <span class="nom">Chagner</span><span class="type">Sur mesure · freelance</span>
+          <span class="desc">Mon atelier. ERP, e-commerce, back-offices, billetterie, formation&nbsp;: du sur-mesure pour les entreprises et les associations, du premier schéma à la mise en production.</span>
         </a>
       </li>
     </ul>
 
-    <p class="et-aussi anno">Et aussi : la billetterie d'un festival pyromusical familial, un tableau de bord fiscal open source pour freelances, et un nouveau side-project <span class="encercle">chaque mois<svg viewBox="0 0 140 46"><path class="trait" style="--l:380" d="M22,6 C70,-3 136,4 132,22 C128,41 52,48 18,38 C-8,30 4,12 40,8"/></svg></span>.<span class="note-marge main" style="right:-76px;top:.2em">on se soigne.</span></p>
+    <h3 class="surtitre livres-titre">Déjà livré, sur commande</h3>
+    <ul class="travaux livres">
+      <li>
+        <div class="ligne">
+          <span class="nom">Le vote de la Croix du Pape</span><span class="type">SOS Calvaires · 2026</span>
+          <span class="desc">Mis en ligne moins d'une semaine après la commande. Près de 77&nbsp;000 voix en 22 jours, des pointes à 8 votes par seconde, moins de 0,5&nbsp;% de votes frauduleux écartés, et un résultat contrôlé par huissier.</span>
+        </div>
+      </li>
+      <li>
+        <div class="ligne">
+          <span class="nom">Handipharm</span><span class="type">ERP · depuis 2025</span>
+          <span class="desc">La sécurisation de toute l'infrastructure, audits à l'appui. Le transfert d'un ERP propriétaire vers Odoo, puis celui d'un site multiboutique vers un Odoo qui centralise tout, pour les pharmacies comme pour le grand public. Résultat&nbsp;: un panier moyen multiplié par trois.</span>
+        </div>
+      </li>
+      <li>
+        <div class="ligne">
+          <span class="nom">Metibat</span><span class="type">Sur mesure · 2026</span>
+          <span class="desc">Le logiciel qui fait tourner une PME du bâtiment au quotidien&nbsp;: chantiers, devis, planning, relevés d'heures. Plus de 1&nbsp;000 relevés repris d'Airtable sans un doublon, en production depuis novembre.</span>
+        </div>
+      </li>
+      <li>
+        <div class="ligne">
+          <span class="nom">Les Nuits de la Sablière</span><span class="type">Billetterie · 2026</span>
+          <span class="desc">Le site d'un festival pyromusical, sa billetterie en ligne, ses billets à QR code et le contrôle d'accès au scanner. Plus de 800 billets dès la première édition, et la suivante déjà en vente sur le même outil.</span>
+        </div>
+      </li>
+      <li>
+        <div class="ligne">
+          <span class="nom">Formations</span><span class="type">En entreprise · 2026</span>
+          <span class="desc">Trois formations animées pour un organisme certifié Qualiopi&nbsp;: Metabase et l'IA, Claude pour alléger l'administratif, Notion. 70&nbsp;% de pratique, chacun repart avec un outil construit sur ses vraies données. Plus de 95&nbsp;% de satisfaction dès la première.</span>
+        </div>
+      </li>
+      <li>
+        <div class="ligne">
+          <span class="nom">Référencement</span><span class="type">WordPress · 2026</span>
+          <span class="desc">Un site qui n'avait jamais été déclaré à Google&nbsp;: 30 pages reprises une à une, et une position moyenne passée de 12,8 à 9,4, donc en première page, en moins d'un mois.</span>
+        </div>
+      </li>
+    </ul>
+
+    <p class="et-aussi anno">Et aussi : un tableau de bord fiscal open source pour freelances, un fantôme dans la barre de menus de mon Mac qui trie mes notifications, et un nouveau side-project <span class="encercle">chaque mois<svg viewBox="0 0 140 46"><path class="trait" style="--l:380" d="M22,6 C70,-3 136,4 132,22 C128,41 52,48 18,38 C-8,30 4,12 40,8"/></svg></span>.<span class="note-marge main" style="right:-108px;top:.2em">on se soigne.</span></p>
 
     <div class="contact anno">
       <p>Un projet, une mission, une question ?
@@ -221,13 +243,21 @@ export default {
     border-bottom:1px solid #e7e3d8;position:relative;
   }
   .travaux li:first-child{border-top:1px solid #e7e3d8}
-  .travaux a.ligne{
+  .travaux .ligne{
     display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline;
     padding:14px 2px;color:inherit;text-decoration:none;
   }
   .travaux .nom{font-weight:600;font-size:1.12em}
   .travaux .type{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gris);white-space:nowrap}
   .travaux .desc{grid-column:1/-1;color:#57534a;font-size:.94em;max-width:56ch}
+  /* chantiers livrés : même liste, sans lien, plus serrée */
+  .livres-titre{margin:2.4em 0 10px;font-weight:400}
+  .livres .ligne{padding:10px 2px;gap:2px 18px}
+  .livres .nom{font-size:1em}
+  .livres .desc{font-size:.9em}
+  /* pas de lien, donc pas d'effet de survol */
+  .travaux.livres li:hover .nom{text-decoration:none}
+  .travaux.livres li:hover .type{color:var(--gris)}
   /* annotation flèche lingopay */
   .fleche-note{
     position:absolute;right:-64px;top:34px;width:130px;

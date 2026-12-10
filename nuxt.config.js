@@ -17,13 +17,13 @@ export default {
       {
         hid: 'description',
         name: 'description',
-        content: "Ingénieur Full Stack 360° indépendant : je conçois, code et opère des SaaS de bout en bout (Nuxt, Supabase, Stripe). Créateur de LingoPay, KinePilot et ScoutLib. Missions freelance via Chagner."
+        content: "Ingénieur Full Stack 360° indépendant : je conçois, code et opère des SaaS de bout en bout (Nuxt, Supabase, Stripe). Créateur de LingoPay et de Podium. Missions freelance via Chagner."
       },
       {name: 'format-detection', content: 'telephone=no'},
       {name: "author", content: "Augustin Ribreau"},
       {
         name: "keywords",
-        content: "Augustin Ribreau, ingénieur full stack 360, développeur full stack, freelance, Nuxt, Supabase, Stripe, SaaS, LingoPay, KinePilot, Metibat, ScoutLib, Chronify, Chagner"
+        content: "Augustin Ribreau, ingénieur full stack 360, développeur full stack, freelance, Nuxt, Supabase, Stripe, SaaS, LingoPay, Podium, PODIVM, Metibat, Chagner"
       },
       {property: "og:title", content: "Augustin Ribreau · Ingénieur Full Stack 360°"},
       {property: "og:type", content: "website"},
